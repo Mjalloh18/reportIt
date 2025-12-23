@@ -1,0 +1,50 @@
+# =====================
+# OS / System
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# IDEs / Editors
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# Environment / Secrets
+# =====================
+.env
+.env.*
+application-local.properties
+
+# =====================
+# Node / React Native
+# =====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+
+# iOS
+ios/Pods/
+ios/build/
+
+# =====================
+# Java / Spring Boot
+# =====================
+target/
+build/
+*.class
+
+# Gradle
+.gradle/
+
+# =====================
+# Logs
+# =====================
+*.log
